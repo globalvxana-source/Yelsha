@@ -139,7 +139,7 @@ async def split_and_send_telegram(bot, full_file, title, part_label):
         if part_dur <= 0: break
         offset += part_dur
         if offset >= total_duration - 1: break
-        await asyncio.sleep(30)
+        await asyncio.sleep(10)
     return part_num
 
 # ======================================================
