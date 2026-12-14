@@ -20,7 +20,7 @@ MIXDROP_EMAIL = os.getenv('MIXDROP_EMAIL')
 MIXDROP_FOLDER_ID = os.getenv('MIXDROP_FOLDER_ID')
 PORT = int(os.getenv('PORT', 10000))
 
-LINKS = [ "https://www.cam4.com/urmeltingpoint",
+LINKS = [ "https://www.cam4.com/boby_brown2023",
          
          "https://www.cam4.com/karla_palacios",
          
