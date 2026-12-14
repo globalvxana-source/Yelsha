@@ -1,4 +1,3 @@
-urmeltingpoint os
 import asyncio
 import threading
 import json
